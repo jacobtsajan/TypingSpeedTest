@@ -61,9 +61,9 @@ Test and improve your typing speed with real-time WPM tracking, accuracy measure
 
 ```
 ┌──────────────────────────────────────────────┐
-│  Time: 12 seconds                            │
-│                                              │
-│  ┌──────────────────────────────────────────┐ │
+│  Time: 12 seconds                            │   |
+│                                              │   |
+│  ┌──────────────────────────────────────────┐│
 │  │ the quick brown fox jumps over the lazy  │ │
 │  │ dog                                      │ │
 │  └──────────────────────────────────────────┘ │
