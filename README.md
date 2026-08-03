@@ -66,9 +66,9 @@ Test and improve your typing speed with real-time WPM tracking, accuracy measure
 │  ┌──────────────────────────────────────────┐│
 │  │ the quick brown fox jumps over the lazy  │ │
 │  │ dog                                      │ │
-│  └──────────────────────────────────────────┘ │
-│                                              │
-│              [ Start Test ]                  │
+│  └──────────────────────────────────────────┘│
+│                                                  │  
+│              [ Start Test ]                      │
 │                                                  │
 │  ┌──────────────────────────────────────────┐│
 │  │ the quick brown fox jumps over th...         |│
